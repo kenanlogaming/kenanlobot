@@ -1,0 +1,20 @@
+# Real açarlar GitHub-a getməsin
+.env
+*.env
+!.env.example
+
+# Botun yaddaş faylı (avtomatik yaranır)
+bot_data.json
+*.tmp
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Sistem faylları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
